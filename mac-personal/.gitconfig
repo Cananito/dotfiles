@@ -1,0 +1,6 @@
+[include]
+  path = .gitconfig_common
+[credential]
+  helper = osxkeychain
+[user]
+  email = cananito@gmail.com
