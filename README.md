@@ -6,6 +6,8 @@
     1. `sudo apt install git`
     1. `cd "$HOME"`
     1. `git clone https://github.com/Cananito/dotfiles.git "$HOME"/dotfiles`
+    1. `cd "$HOME"/dotfiles`
+    1. `git config --local user.email cananito@gmail.com`
 1. `sh $HOME/dotfiles/setup-scripts/linux-personal/all.sh`
 
 ## mac-personal (non-existent at the moment)
@@ -14,6 +16,8 @@
 1. Set up dotfiles repo:
     1. `cd "$HOME"`
     1. `git clone https://github.com/Cananito/dotfiles.git "$HOME"/dotfiles`
+    1. `cd "$HOME"/dotfiles`
+    1. `git config --local user.email cananito@gmail.com`
 1. `sh $HOME/dotfiles/setup-scripts/mac-personal/all.sh`
 1. Set up iTerm2 config.
     1. Go to Settings > General > Settings > Import All Settings and Data...
