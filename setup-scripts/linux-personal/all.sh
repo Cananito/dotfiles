@@ -1,4 +1,4 @@
-SCRIPTS_DIR="$PWD"/"$(dirname $0)"
+SCRIPTS_DIR="$(dirname $0)"
 sh "$SCRIPTS_DIR"/install-apt-packages.sh
 sh "$SCRIPTS_DIR"/install-stow.sh
 sh "$SCRIPTS_DIR"/install-vim.sh
