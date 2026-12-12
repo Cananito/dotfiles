@@ -2,13 +2,50 @@
 
 ## linux-personal
 
-1. Set up dotfiles repo:
+1. Install git
     1. `sudo apt install git`
+1. Set up SSH public key and add it to server's config
+    1. `ssh-keygen`
+    1. Press enter for all questions (default file locataion, empty passphrase)
+    1. `cat ~/.ssh/id_ed25519.pub`
+    1. Copy the public key and add it to my server's `/home/rogelio/.ssh/authorized_keys` file.
+    1. Copy the public key and add it to my server's `/home/git/.ssh/authorized_keys` file.
+1. Set up dotfiles repo:
     1. `cd "$HOME"`
     1. `git clone https://github.com/Cananito/dotfiles.git "$HOME"/dotfiles`
     1. `cd "$HOME"/dotfiles`
     1. `git config --local user.email cananito@gmail.com`
 1. `sh $HOME/dotfiles/setup-scripts/linux-personal/all.sh`
+
+## linux-server
+
+1. SSH into server with root account.
+1. Disable password dictionary check
+    1. `sudo vim /etc/pam.d/common-password`
+    1. Add `dictcheck=0` to the `pam_pwquality.so` line.
+    1. Exit vim.
+1. Set up rogelio account
+    1. `sudo adduser rogelio` (use password from accounts.txt, empty the rest)
+    1. `sudo usermod -aG sudo rogelio`
+1. Add local the public key(s) from local computer(s) to SSH authorized keys
+    1. `vim .ssh/authorized_keys`
+    1. Paste public key from local computer (`cat ~/.ssh/id_ed25519.pub` e.g.)
+1. SSH into server with rogelio account.
+1. Install git
+    1. `sudo apt install git`
+1. Set up dotfiles repo:
+    1. `cd "$HOME"`
+    1. `git clone https://github.com/Cananito/dotfiles.git "$HOME"/dotfiles`
+1. `sh $HOME/dotfiles/setup-scripts/linux-server/all.sh`
+1. Add local the public key(s) from local computer(s) to SSH authorized keys
+    1. `su git`
+    1. `cd`
+    1. `vim .ssh/authorized_keys`
+    1. Paste public key from local computer (`cat ~/.ssh/id_ed25519.pub` e.g.)
+    1. `exit`
+1. Push all git repos from a local machine to this server.
+1. Set up certbot
+    1. `certbot --nginx`
 
 ## mac-personal (non-existent at the moment)
 
