@@ -40,6 +40,7 @@
     1. `git config --local user.email cananito@gmail.com`
     1. `cd "$HOME"`
 1. `sh $HOME/dotfiles/setup-scripts/linux-server/all.sh`
+    - NOTE: git user setup needs to be done manually for now.
 1. Add local the public key(s) from local computer(s) to SSH authorized keys
     1. `su git`
     1. `cd`

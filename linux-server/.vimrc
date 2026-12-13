@@ -1,14 +1,5 @@
 source $HOME/.vimrc_common
 
-" OSC 52 package.
-" :h osc52-install
-" :h package-osc52
-" :h osc52.txt
-packadd osc52
-set clipmethod+=osc52
-let g:osc52_force_avail = v:true
-let g:osc52_disable_paste = v:true
-
 " Highlight trailing whitespace.
 "   \v            verymagic
 "   (^|\S@<=)\s+  match whitespace extending back to the start of line or

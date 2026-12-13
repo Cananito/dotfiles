@@ -12,7 +12,7 @@ if [ ! -f "$HOME"/dotfiles/tars/vim.tar.gz ]; then
 fi
 tar -xzf vim.tar.gz
 cd "$HOME"/dotfiles/tars/vim-5c1b989b4aabf1549910752dcfb44030e64edfcc
-./configure --with-x --enable-gui=no
+./configure
 make
 sudo make install
 make clean distclean
