@@ -5,5 +5,5 @@ sudo apt install \
   gcc \
   htop \
   nginx \
-  python-certbot-nginx \
+  python3-certbot-nginx \
   tmux \
