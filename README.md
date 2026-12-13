@@ -27,10 +27,13 @@
 1. Set up rogelio account
     1. `sudo adduser rogelio` (use password from accounts.txt, empty the rest)
     1. `sudo usermod -aG sudo rogelio`
+1. SSH into server with rogelio account.
 1. Add local the public key(s) from local computer(s) to SSH authorized keys
+    1. `mkdir ~/.ssh`
+    1. `chmod 700 ~/.ssh`
     1. `vim .ssh/authorized_keys`
     1. Paste public key from local computer (`cat ~/.ssh/id_ed25519.pub` e.g.)
-1. SSH into server with rogelio account.
+    1. `chmod 600 ~/.ssh/authorized_keys`
 1. Install git
     1. `sudo apt install git`
 1. Set up dotfiles repo:
@@ -40,12 +43,16 @@
     1. `git config --local user.email cananito@gmail.com`
     1. `cd "$HOME"`
 1. `sh $HOME/dotfiles/setup-scripts/linux-server/all.sh`
-    - NOTE: git user setup needs to be done manually for now.
-1. Add local the public key(s) from local computer(s) to SSH authorized keys
+1. Set up git user (all.sh has the automation for this commented out)
+    1. `sudo adduser git`
     1. `su git`
     1. `cd`
+    1. `mkdir ~/.ssh`
+    1. `chmod 700 ~/.ssh`
     1. `vim .ssh/authorized_keys`
     1. Paste public key from local computer (`cat ~/.ssh/id_ed25519.pub` e.g.)
+    1. `chmod 600 ~/.ssh/authorized_keys`
+    1. `chsh git -s /usr/bin/git-shell`
     1. `exit`
 1. Push all git repos from a local machine to this server.
 1. Set up certbot
