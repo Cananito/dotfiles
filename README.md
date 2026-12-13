@@ -55,6 +55,7 @@
     1. `chsh git -s /usr/bin/git-shell`
     1. `exit`
 1. Push all git repos from a local machine to this server.
+    1. `sh $HOME/dotfiles/setup-scripts/linux-server/setup-git-repos.sh`
 1. Set up certbot
     1. `certbot --nginx`
 
