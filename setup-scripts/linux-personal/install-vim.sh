@@ -16,5 +16,6 @@ cd "$HOME"/dotfiles/tars/vim-5c1b989b4aabf1549910752dcfb44030e64edfcc
 make
 sudo make install
 make clean distclean
-rm -rf "$HOME"/dotfiles/tars/vim92
+# rm -rf "$HOME"/dotfiles/tars/vim92
+rm -rf "$HOME"/dotfiles/tars/vim-5c1b989b4aabf1549910752dcfb44030e64edfcc
 cd "$CURR_LOCATION"
