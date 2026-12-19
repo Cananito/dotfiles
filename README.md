@@ -58,6 +58,7 @@
     1. `sudo git init --bare /home/git/barbellcalc.git`
     1. `sudo git init --bare /home/git/c_dev.git`
     1. `sudo git init --bare /home/git/dictionary.git`
+    1. `sudo git init --bare /home/git/dotfiles.git`
     1. `sudo git init --bare /home/git/notebooks.git`
     1. `sudo git init --bare /home/git/rogelios_website.git`
 1. Push all git repos from a local machine to this server.
