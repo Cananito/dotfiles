@@ -55,25 +55,27 @@
     1. `chsh git -s /usr/bin/git-shell`
     1. `exit`
 1. Set up bare git repos in git user (TODO: move this to a setup-script)
-    1. `sudo git init --bare /home/git/barbellcalc.git`
-    1. `sudo git init --bare /home/git/c_dev.git`
-    1. `sudo git init --bare /home/git/dictionary.git`
-    1. `sudo git init --bare /home/git/dotfiles.git`
-    1. `sudo git init --bare /home/git/notebooks.git`
-    1. `sudo git init --bare /home/git/rogelios_website.git`
-    1. `sudo git init --bare /home/git/asm_dev.git`
-    1. `sudo git init --bare /home/git/web_dev.git`
-    1. `sudo git init --bare /home/git/world_cup_simulator.git`
-    1. `sudo mkdir /home/git/archived`
-    1. `sudo git init --bare /home/git/archived/flash_cards.git`
-    1. `sudo git init --bare /home/git/archived/txt_editor.git`
-    1. `sudo git init --bare /home/git/archived/soundboard.git`
-    1. `sudo git init --bare /home/git/archived/SwiftComputerScience.git`
-    1. `sudo git init --bare /home/git/archived/SwiftPlaygrounds.git`
-    1. `sudo git init --bare /home/git/archived/LocalizationCSV.git`
-    1. `sudo git init --bare /home/git/archived/LittleConsole.git`
-    1. `sudo git init --bare /home/git/archived/BezierHeart.git`
-    1. `sudo git init --bare /home/git/archived/CananitoControls.git`
+    1. `su -s /bin/bash git`
+    1. `git config --global init.defaultBranch master`
+    1. `git init --bare /home/git/barbellcalc.git`
+    1. `git init --bare /home/git/c_dev.git`
+    1. `git init --bare /home/git/dictionary.git`
+    1. `git init --bare /home/git/dotfiles.git`
+    1. `git init --bare /home/git/notebooks.git`
+    1. `git init --bare /home/git/rogelios_website.git`
+    1. `git init --bare /home/git/asm_dev.git`
+    1. `git init --bare /home/git/web_dev.git`
+    1. `git init --bare /home/git/world_cup_simulator.git`
+    1. `mkdir /home/git/archived`
+    1. `git init --bare /home/git/archived/flash_cards.git`
+    1. `git init --bare /home/git/archived/txt_editor.git`
+    1. `git init --bare /home/git/archived/soundboard.git`
+    1. `git init --bare /home/git/archived/SwiftComputerScience.git`
+    1. `git init --bare /home/git/archived/SwiftPlaygrounds.git`
+    1. `git init --bare /home/git/archived/LocalizationCSV.git`
+    1. `git init --bare /home/git/archived/LittleConsole.git`
+    1. `git init --bare /home/git/archived/BezierHeart.git`
+    1. `git init --bare /home/git/archived/CananitoControls.git`
 1. Push all git repos from a local machine to this server.
 1. Set up certbot
     1. `certbot --nginx`
